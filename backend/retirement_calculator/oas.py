@@ -8,8 +8,7 @@ def oas_start_factor(start_age: int) -> tuple[float, str | None]:
     warning = None
     if start_age > 70:
         warning = (
-            "OAS deferral increase is capped at age 70; "
-            "payment still starts at configured age."
+            "OAS deferral increase is capped at age 70; payment still starts at configured age."
         )
     if start_age < 65:
         warning = "OAS cannot start before age 65; calculations use age 65 for the deferral factor."

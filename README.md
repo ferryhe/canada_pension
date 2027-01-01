@@ -6,11 +6,13 @@ tool-calling assistant layer, and a React dashboard.
 
 ## Quick Start
 
+Use Python 3.14 for development. CI tests Python 3.13 and 3.14.
+Run `uv run --extra dev ruff check .`, `uv run --extra dev ruff format .` and `uv run --extra dev pytest`.
+
 ```powershell
-python -m venv .venv
-.\\.venv\\Scripts\\python -m pip install -e ".[dev]"
-retirement simulate --config config.example.yaml --output result.json
-retirement serve
+uv sync --locked --extra dev
+uv run --no-sync retirement simulate --config config.example.yaml --output result.json
+uv run --no-sync retirement serve
 ```
 
 Frontend:
