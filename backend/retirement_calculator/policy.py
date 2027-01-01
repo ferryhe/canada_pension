@@ -29,8 +29,7 @@ SOURCES = [
     ),
     PolicySource(
         "OAS payment amounts",
-        "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/"
-        "payments.html",
+        "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
         "2026-04",
     ),
     PolicySource(

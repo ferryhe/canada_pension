@@ -6,8 +6,7 @@ def cpp_start_factor(start_age: int) -> tuple[float, str | None]:
     warning = None
     if start_age > 70:
         warning = (
-            "CPP deferral increase is capped at age 70; "
-            "payment still starts at configured age."
+            "CPP deferral increase is capped at age 70; payment still starts at configured age."
         )
 
     if effective_age < 65:
